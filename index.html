@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#home">Okoi<span> Otu</span></a>
+
+      <!-- simple CSS-only mobile toggle (checkbox) -->
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#experiences">Experience</a></li>
+          <li><a href="#educations">Education</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ====== HERO / SLIDER-STYLE AREA ====== -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-left">
+          <div class="intro">
+            <!-- small inline SVG icon like original -->
+            <svg class="icon-user" width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.6"/></svg>
+
+            <h1 class="title">Hi, I’m <strong class="accent">Okoi Otu</strong></h1>
+            <p class="lead">Web designer and developer — I build clear, modern interfaces and delightful user experiences.</p>
+          </div>
+
+          <ul class="contact-info">
+            <li><strong>Role:</strong> Web designer &amp; developer</li>
+            <li><strong>Email:</strong> <a href="mailto:john.slady@gmail.com">john.slady@gmail.com</a></li>
+            <li><strong>Location:</strong> Paris fan</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn" href="#contacts">Download CV</a>
+            <a class="btn" ghost" href="#contacts">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-image">
+            <img src="img/hero.jpg" alt="hero portrait">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== EXPERIENCE ====== -->
+    <section id="experiences" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h1>My Experience</h1>
+          <span class="subtitle">Over 5 years of experience</span>
+        </header>
+
+        <div class="experience-list">
+          <!-- experience item -->
+          <article class="exp-item">
+            <figure class="exp-thumb">
+              <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=60&auto=format&fit=crop" alt="">
+            </figure>
+            <div class="exp-body">
+              <span class="exp-date">2023 - Present</span>
+              <h3 class="exp-title">Liviasoft Technologies Limited, Nigeria</h3>
+              <h4 class="exp-sub">Procurement &amp; Technical Documentation Specialist</h4>
+              <p class="exp-desc">Developed accurate and detailed quotations for procurement projects and managed technical and financial documentation for bidding processesrs to ensure compliance and timely delivery of required documents.</p>
+            </div>
+            <div class="exp-cta">
+              <a class="btn" href="#contacts">Contact me</a>
+            </div>
+          </article>
+
+          <article class="exp-item">
+            <figure class="exp-thumb">
+              <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=60&auto=format&fit=crop" alt="">
+            </figure>
+            <div class="exp-body">
+              <span class="exp-date">2021 - 2023</span>
+              <h3 class="exp-title">Charles Edet Effiong Foundation. (NGO)</h3>
+              <h4 class="exp-sub">Data Clerk</h4>
+              <p class="exp-desc">Entered and updated data accurately into company databases, ensuring data integrity and consistency.</p>
+            </div>
+            <div class="exp-cta">
+              <a class="btn" href="#contacts">Contact me</a>
+            </div>
+          </article>
+
+          <article class="exp-item">
+            <figure class="exp-thumb">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=60&auto=format&fit=crop" alt="">
+            </figure>
+            <div class="exp-body">
+              <span class="exp-date">2020 - 2021</span>
+              <h3 class="exp-title">Obung Quarry Company, Akamkpa, Cross River State</h3>
+              <h4 class="exp-sub">Payroll Clerk</h4>
+              <p class="exp-desc">Processed employee payrolls accurately and on time, ensuring compliance with company policies and regulations and Maintained and updated payroll records, including employee information, deductions, and benefits.</p>
+            </div>
+            <div class="exp-cta">
+              <a class="btn" href="#contacts">Contact me</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== EDUCATION ====== -->
+    <section id="educations" class="section alt">
+    <div class="wrap">
+        <header class="section-head">
+        <span class="subtitle">PhD, Master and Bachelor</span>
+        <h1>Education</h1>
+        </header>
+
+        <div class="edu-grid">
+        <!-- Education Card 1 -->
+        <div class="edu-card">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&q=60&auto=format&fit=crop" alt="Graduation photo">
+            <div class="edu-body">
+            <span class="edu-date">2010 – 2014</span>
+            <h3>Bachelor of Computer Science</h3>
+            <p>
+                Completed a four-year Computer Science program focused on software engineering, algorithms, and web technologies.  
+                Graduated with distinction after building a final-year project on responsive front-end frameworks and database integration.</p>
+            </div>
+        </div>
+
+        <!-- Education Card 2 -->
+        <div class="edu-card">
+            <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?w=900&q=60&auto=format&fit=crop" alt="Online course">
+            <div class="edu-body">
+            <span class="edu-date">2021</span>
+            <h3>Full-Stack Web Development Bootcamp</h3>
+            <p>
+                Completed an intensive coding bootcamp covering both front-end and back-end technologies, including  
+                JavaScript, React, Node.js, and RESTful APIs. Developed several real-world projects demonstrating clean code practices  
+                and modern development workflows.
+            </p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- ====== RESUME (CSS TABS) ====== -->
+    <section id="resume" class="section">
+    <div class="wrap">
+        <header class="section-head">
+        <span class="subtitle">7+ Years of Experience</span>
+        <h1>My Resume</h1>
+        </header>
+
+        <!-- CSS tab controls using radio inputs -->
+        <div class="tabs">
+        <input type="radio" name="tabs" id="tab-education" checked>
+        <label for="tab-education">Education</label>
+
+        <input type="radio" name="tabs" id="tab-professional">
+        <label for="tab-professional">Professional Skills</label>
+
+        <input type="radio" name="tabs" id="tab-experience">
+        <label for="tab-experience">Experience</label>
+
+        <div class="tab-panels">
+            <!-- ===== Education Panel ===== -->
+            <section class="panel" id="panel-education">
+            <div class="resume-grid">
+                <div class="resume-col">
+                <span class="small">2010 – 2014</span>
+                <h3>Academic Background</h3>
+                <article class="resume-item">
+                    <h4>Bachelor of Computer Science</h4>
+                    <small>University of Calabar</small>
+                    <p>
+                    Studied core computer science concepts including data structures, algorithms, and software architecture.  
+                    Built several team projects focused on front-end development and user experience design.
+                    </p>
+                </article>
+
+                <article class="resume-item">
+                    <h4>Professional Diploma in Software Engineering</h4>
+                    <small>NIT Learning Institute</small>
+                    <p>
+                    Completed a specialized diploma emphasizing full-stack development — mastering HTML5, CSS3, JavaScript,  
+                    and backend technologies. Graduated top 10% of the class.
+                    </p>
+                </article>
+                </div>
+
+                <div class="resume-col">
+                <span class="small">2018 – 2021</span>
+                <h3>Certifications & Continuous Learning</h3>
+                <article class="resume-item">
+                    <h4>Front-End Web Development</h4>
+                    <small>FreeCodeCamp / Coursera</small>
+                    <p>
+                    Earned certifications in responsive web design and front-end libraries including React and Sass.  
+                    Developed multiple personal projects applying modern design systems.
+                    </p>
+                </article>
+
+                <article class="resume-item">
+                    <h4>UI/UX Design Foundations</h4>
+                    <small>Google UX Certificate Program</small>
+                    <p>
+                    Studied design thinking, user research, prototyping, and accessibility principles to enhance the usability  
+                    and aesthetic of web applications.
+                    </p>
+                </article>
+                </div>
+            </div>
+            </section>
+
+            <!-- ===== Professional Skills Panel ===== -->
+            <section class="panel" id="panel-professional">
+            <div class="skill-grid">
+                <div class="skill-col">
+                <h4>Design Skills</h4>
+                <div class="skill"><span>Figma</span><div class="bar"><div style="width:95%"></div></div></div>
+                <div class="skill"><span>Adobe XD</span><div class="bar"><div style="width:85%"></div></div></div>
+                <div class="skill"><span>Photoshop</span><div class="bar"><div style="width:80%"></div></div></div>
+                <div class="skill"><span>Responsive Layout Design</span><div class="bar"><div style="width:90%"></div></div></div>
+                </div>
+
+                <div class="skill-col">
+                <h4>Development Skills</h4>
+                <div class="skill"><span>HTML5</span><div class="bar"><div style="width:95%"></div></div></div>
+                <div class="skill"><span>CSS3 / SCSS</span><div class="bar"><div style="width:90%"></div></div></div>
+                <div class="skill"><span>JavaScript (ES6+)</span><div class="bar"><div style="width:88%"></div></div></div>
+                <div class="skill"><span>React &amp; Next.js</span><div class="bar"><div style="width:82%"></div></div></div>
+                <div class="skill"><span>Node.js &amp; Express</span><div class="bar"><div style="width:75%"></div></div></div>
+                </div>
+            </div>
+            </section>
+
+            <!-- ===== Experience Panel ===== -->
+            <section class="panel" id="panel-experience">
+            <div class="resume-grid">
+                <div class="resume-col">
+                <span class="small">2015 – 2019</span>
+                <h3>Professional Experience</h3>
+                <article class="resume-item">
+                    <h4>Front-End Developer</h4>
+                    <small>BrightPixel Studios</small>
+                    <p>
+                    Designed and implemented responsive user interfaces for corporate and startup clients.  
+                    Optimized page performance, accessibility, and SEO, increasing user retention by 30%.
+                    </p>
+                </article>
+
+                <article class="resume-item">
+                    <h4>UI/UX Designer</h4>
+                    <small>NextWave Digital</small>
+                    <p>
+                    Collaborated with product teams to develop design systems and wireframes.  
+                    Used Figma and Adobe XD to prototype intuitive web and mobile experiences.
+                    </p>
+                </article>
+                </div>
+
+                <div class="resume-col">
+                <span class="small">2020 – Present</span>
+                <h3>Freelance & Recent Roles</h3>
+                <article class="resume-item">
+                    <h4>Full-Stack Web Developer</h4>
+                    <small>Freelance / Remote</small>
+                    <p>
+                    Delivered modern web applications using React, Node.js, and REST APIs.  
+                    Managed client projects from concept to deployment with emphasis on scalability and clean UI.
+                    </p>
+                </article>
+
+                <article class="resume-item">
+                    <h4>Technical Mentor</h4>
+                    <small>Code Academy Africa</small>
+                    <p>
+                    Mentored junior developers on web technologies and best coding practices.  
+                    Conducted weekly workshops on responsive design, Git workflows, and UI development.
+                    </p>
+                </article>
+                </div>
+            </div>
+            </section>
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- ====== PORTFOLIO ====== -->
+    <section id="portfolio" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="subtitle">Visit my portfolio and keep your feedback</span>
+          <h1>My Portfolio</h1>
+        </header>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=60&auto=format&fit=crop" alt="">
+            <div class="p-meta"><span class="tag">PHOTOSHOP</span><span class="likes">650 ♥</span></div>
+            <h3>Mobile app landing design &amp; Services</h3>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=900&q=60&auto=format&fit=crop" alt="">
+            <div class="p-meta"><span class="tag">FIGMA</span><span class="likes">420 ♥</span></div>
+            <h3>Web app Responsive design &amp; Services</h3>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900&q=60&auto=format&fit=crop" alt="">
+            <div class="p-meta"><span class="tag">LARAVEL</span><span class="likes">300 ♥</span></div>
+            <h3>PHP with app landing design &amp; Services</h3>
+          </article>
+
+          <article class="portfolio-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=60&auto=format&fit=crop" alt="">
+            <div class="p-meta">
+              <span class="tag">REACT</span><span class="likes">480 ♥</span>
+            </div>
+            <h3>React-based Dashboard UI Design</h3>
+          </article>
+        </article>
+
+        <article class="portfolio-card">
+        <img src="https://images.unsplash.com/photo-1603201667493-4c2696de0b1f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=871" alt="">
+        <div class="p-meta">
+            <span class="tag">WORDPRESS</span><span class="likes">560 ♥</span>
+        </div>
+        <h3>Corporate Business Landing Page</h3>
+        </article>
+
+        <article class="portfolio-card">
+        <img src="https://images.unsplash.com/photo-1593642634367-d91a135587b5?w=900&q=60&auto=format&fit=crop" alt="">
+        <div class="p-meta">
+            <span class="tag">VUE</span><span class="likes">730 ♥</span>
+        </div>
+        <h3>Vue.js Application Admin Dashboard</h3>
+        </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BLOG ====== -->
+    <section id="blog" class="section alt">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="subtitle">Insights & Inspiration</span>
+          <h2>My Blog</h2>
+        </header>
+
+        <div class="blog-grid">
+          <!-- Blog Post 1 -->
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1584907797015-7554cd315667?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=876" alt="Building your first website">
+            <div class="blog-body">
+              <div class="meta"><span>Web Development</span> • <span>4 min read</span></div>
+              <h3>
+                <a href="blog-post1.html">How I Built My First Website From Scratch</a>
+              </h3>
+              <p>A look back at how I created my first responsive website using HTML and CSS...</p>
+            </div>
+          </article>
+
+          <!-- Blog Post 2 -->
+          <article class="blog-card">
+            <img src="https://plus.unsplash.com/premium_photo-1683133723333-460467792af9?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=870" alt="Designing for accessibility">
+            <div class="blog-body">
+              <div class="meta"><span>Design & Accessibility</span> • <span>5 min read</span></div>
+              <h3>
+                <a href="blog-post2.html">Designing for Accessibility: Why It Matters</a>
+              </h3>
+              <p>Accessibility isn’t just a feature — it’s a responsibility...</p>
+            </div>
+          </article>
+
+          <!-- Blog Post 3 -->
+          <article class="blog-card">
+            <img src="https://plus.unsplash.com/premium_photo-1663054611245-7d18f36e1cfa?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=868" alt="Tools for developers">
+            <div class="blog-body">
+              <div class="meta"><span>Productivity</span> • <span>6 min read</span></div>
+              <h3>
+                <a href="blog-post3.html">Top 10 Tools Every Front-End Developer Should Use</a>
+              </h3>
+              <p>From VS Code extensions to design handoff tools, here’s my curated list...</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ====== CONTACT / FOOTER ====== -->
+    <footer id="footer" class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-about">
+          <h3>Okoi Otu</h3>
+          <p>Web designer and developer — I build clear, modern interfaces and delightful user experiences.</p>
+        </div>
+
+        <div class="footer-contact" id="contacts">
+          <h4>Contact Me</h4>
+          <p>Email: <a href="mailto:example@email.com">okoi.otu.okoi@email.com</a></p>
+          <p>Location: Your City, Country</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="credits">
+        <div class="wrap">© <span id="year">2025</span> — Built with ❤️</div>
+      </div>
+    </footer>
+
+  </main>
+
+</body>
+</html>
